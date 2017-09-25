@@ -1,0 +1,1 @@
+github-issue-exprot is a simple maven project to export in an excel file open github issues.
